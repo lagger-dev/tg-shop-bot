@@ -1,0 +1,7 @@
+config.json
+shop.db
+shop.db-wal
+shop.db-shm
+__pycache__/
+venv/
+.venv/
